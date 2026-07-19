@@ -4,7 +4,7 @@
 This project compares two audio recordings using frequency-domain analysis.
 Fast Fourier Transform (FFT) is applied to extract frequency characteristics,
 and a similarity score is computed to measure how closely the two audio files match.
-
+ 
 ## Features
 - Frequency-domain comparison of two audio signals
 - Single combined frequency spectrum plot
