@@ -7,7 +7,7 @@ and a similarity score is computed to measure how closely the two audio files ma
  
 ## Features
 - Frequency-domain comparison of two audio signals
-- Single combined frequency spectrum plot
+- Single combined frequency spectrum plot 
 - Numerical similarity score using cosine similarity
 
 ## Tools Used
